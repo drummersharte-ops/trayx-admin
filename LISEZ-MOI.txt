@@ -1,0 +1,27 @@
+TRAYX ADMIN — application d'administration de TRAYX Player (page web installable sur le téléphone)
+
+Fichiers à mettre en ligne (les 4, à la racine du dépôt GitHub) :
+  index.html, manifest.webmanifest, icon-192.png, icon-512.png
+
+MISE EN LIGNE (GitHub Pages, depuis le téléphone, sans compiler)
+1. GitHub > « + » > New repository > nom : trayx-admin > Public > Create repository.
+2. « uploading an existing file » : ajoute les 4 fichiers > Commit changes.
+3. Settings > Pages > Source : « Deploy from a branch » > Branch : main, dossier « / (root) » > Save.
+4. Après 1 à 2 minutes, l'adresse est : https://TON-NOM-GITHUB.github.io/trayx-admin/
+
+RÉGLAGE SUPABASE (une seule fois)
+Supabase > projet « TRAYX Admin » > Authentication > URL Configuration :
+  - Site URL : https://TON-NOM-GITHUB.github.io/trayx-admin/
+  - Redirect URLs > Add URL : https://TON-NOM-GITHUB.github.io/trayx-admin/**
+
+PREMIÈRE CONNEXION
+Ouvre l'adresse dans Chrome > « Se connecter avec Google » > compte trayadeurtrayx@gmail.com.
+Ce compte est reconnu automatiquement comme propriétaire. Tout autre compte voit « Accès refusé ».
+Pour l'installer comme une application : menu ⋮ de Chrome > « Ajouter à l'écran d'accueil ».
+
+CE QUE FAIT L'APPLICATION
+  Tableau : utilisateurs, actifs 24 h / 7 jours, abonnements, ouvertures, graphique 30 jours, versions de l'APK, dernières ouvertures.
+  Utilisateurs : liste, recherche, fiche (appareil, version, abonnements), bouton « Écrire un message ».
+  Abonnements : liste, ajout manuel, changement de statut.
+  Messages : envoi à tous ou à une personne, nombre de réceptions, suppression.
+  Plus : versions de l'APK (ajout, publication), suggestions des utilisateurs, déconnexion.
